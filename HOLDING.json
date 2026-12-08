@@ -1,1 +1,5 @@
-{"wallet": "0xAF2E02FA74CD53602E4bAfeD07F0e7bba3A1d74A", "item": "1743", "signature": "PENDING"}
+{
+  "wallet": "0xAF2E02FA74CD53602E4bAfeD07F0e7bba3A1d74A",
+  "item": "1743",
+  "signature": "0xd8e9269c72b406fc1c0ec6732ea525c5db6f27f5fb4b2cc903923f77c881d6ed7f203119da71db5fc841374ad831db476187cef865312464d06125d914b06e461b"
+}
